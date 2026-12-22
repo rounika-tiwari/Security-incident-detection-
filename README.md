@@ -58,3 +58,8 @@ Security-incident-detection-/
     ├── main.jsx
     ├── index.css
     └── CaseTrack.jsx
+
+## Deployment
+
+The `main` branch is built and deployed to GitHub Pages by GitHub Actions.
+The default site URL is https://rounika-tiwari.github.io/Security-incident-detection-/.
